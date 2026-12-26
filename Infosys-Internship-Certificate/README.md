@@ -2,4 +2,4 @@
 
 ## Certificate
 
-![InfosysVirtualInternshipCertificate](./Infosys Certificate.pdf)
+![InfosysVirtualInternshipCertificate](./Infosys%20Certificate.pdf)
