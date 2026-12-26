@@ -2,4 +2,4 @@
 
 ## Certificate
 
-![Indian Railways Summer Internship 2025](./blwCertificateIntern.png)
+![Indian Railways Summer Internship 2025](./blwCertificateIntern.jpg)
